@@ -1,23 +1,23 @@
 class Flowcylint < Formula
   desc "Linter CLI and WASI rule runner for Flowcy"
   homepage "https://github.com/rxtech-lab/flowcylint"
-  version "1.5.0"
+  version "1.6.0"
 
   on_macos do
     on_arm do
       url "https://github.com/rxtech-lab/flowcylint/releases/download/v#{version}/flowcylint-darwin-arm64.zip"
-      sha256 "d1cd5ba4f18d7054062ce3090f8eb2f1552516939d0e294ce63445cedc8c2be1"
+      sha256 "ef50d84d95eddd5b0e7865eff542a1c6ab9a348c8aabc7dcc58e36e553ce4df2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/rxtech-lab/flowcylint/releases/download/v#{version}/flowcylint-linux-arm64.zip"
-      sha256 "b11e836f103498e3206f42294894d52a704d6af3497fae8580f4cb21f1d0dccb"
+      sha256 "ae9ed9bb7a09317d0f505168a89e3fbe649a3aa4a4acdac1544830fa64e4b8ff"
     end
     on_intel do
       url "https://github.com/rxtech-lab/flowcylint/releases/download/v#{version}/flowcylint-linux-amd64.zip"
-      sha256 "6f2f7cb0f3a0e6e8535bff8feb35ff634084756ec5931c26e3a8d3039d8ad314"
+      sha256 "5bb533694b5d14dc91718b837014d7f035b4180245f267110d62188fe7e6fffd"
     end
   end
 
