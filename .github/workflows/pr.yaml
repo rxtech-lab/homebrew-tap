@@ -7,7 +7,7 @@ jobs:
   test:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Validate Ruby syntax for all formulas
         run: |
           for formula in Formula/*.rb; do
